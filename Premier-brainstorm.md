@@ -1,8 +1,12 @@
 # Analyse des besoins
 Qui: un conseiller.ère municipal ou maire.resse
+
 Quoi: Accès à un logiciel via mobile, avec formulaire et base de donnée
+
 Pourquoi: Faire du porte à porte, partage de donnée et multi-utilisateur
+
 Solution précédante: formulaire sur Microsoft Access
+
 Besoin: plusieurs vues, plusieurs modèles, des restrictions d'accès à l'information et une facilité de ceuillette d'information
 
 # Rôle
